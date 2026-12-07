@@ -1,5 +1,8 @@
 #pragma GCC optimize ("O0")
 
+#include "FreeRTOS.h"
+#include "task.h"
+#include "pico/stdlib.h"
 
 void busy_task(__unused void *params) {
     while (1) {
