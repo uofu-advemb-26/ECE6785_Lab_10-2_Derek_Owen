@@ -14,7 +14,11 @@ Both WAKE_EN, SLEEP_EN have default values of `0x1`
 ENABLE regiser defaults to `0x0` 
 # LED and Setup
 Red LED and a 1K Ohm Resistor.
-# Sleep.C Measurements
+# sleep.c Measurements
 On pin 15, our minimum was 18.05 mA.
 The Average was 18.62 mA.
 max was 19.23 mA.
+# sleep_threads.c Measurements
+On pin 15, our minimum was 20.82 mA.
+The Average was 21.42 mA.
+max was 22.02  mA.
