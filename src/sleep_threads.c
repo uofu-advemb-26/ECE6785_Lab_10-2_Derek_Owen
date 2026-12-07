@@ -23,7 +23,7 @@ void main_task(__unused void *params) {
         gpio_put(LED_PIN_15, 1);
         vTaskDelay(BLINK_DELAY_MS);
         gpio_put(LED_PIN_15, 0);
-        vTaskDelay(BLINK_DELAY_MS);
+        vTaskDelay(BLINK_DELAY_MS); // vTaskDelay(pdMS_TO_TICKS(BLINK_DELAY_MS));?
     }
 }
 
