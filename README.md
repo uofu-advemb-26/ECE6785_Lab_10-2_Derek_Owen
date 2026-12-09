@@ -18,7 +18,11 @@ Red LED and a 1K Ohm Resistor.
 On pin 15, our minimum was 18.05 mA.
 The Average was 18.62 mA.
 max was 19.23 mA.
-# sleep_threads.c Measurements
+# sleep_threads.c Measurements (wait for interrupt)
 On pin 15, our minimum was 20.82 mA.
 The Average was 21.42 mA.
 max was 22.02  mA.
+# 100PercentUtil.c Measurements
+Our minimum was 21.1068 mA
+The average was 21.13328 mA
+max was 21.1643 mA
