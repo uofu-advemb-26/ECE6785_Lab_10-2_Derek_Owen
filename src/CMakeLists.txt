@@ -2,7 +2,8 @@
 add_executable(hello_freertos
     #hello_freertos.c
     #sleep.c
-    sleep_threads.c
+    #sleep_threads.c
+    100PercentUtil.c
     )
 
 pico_set_program_name(hello_freertos "test")
